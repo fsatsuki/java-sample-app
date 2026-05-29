@@ -1,5 +1,6 @@
 package com.aws.pattern.myapp.web.rest.errors;
 
+import java.io.Serial;
 import java.net.URI;
 import java.util.HashMap;
 import java.util.Map;
@@ -8,6 +9,7 @@ import org.zalando.problem.Status;
 
 public class BadRequestAlertException extends AbstractThrowableProblem {
 
+    @Serial
     private static final long serialVersionUID = 1L;
 
     private final String entityName;
