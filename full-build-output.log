@@ -1,0 +1,463 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------< com.aws.pattern.myapp:sample-application >--------------
+[INFO] Building Sample Application 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] 1 problem was encountered while building the effective model for org.javassist:javassist:jar:3.20.0-GA during dependency collection step for project (use -X to see details)
+[INFO] 
+[INFO] --- clean:3.1.0:clean (default-clean) @ sample-application ---
+[INFO] Deleting /data/code/target
+[INFO] 
+[INFO] --- resources:3.2.0:copy-resources (default-resources) @ sample-application ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Using 'UTF-8' encoding to copy filtered properties files.
+[INFO] Copying 4 resources
+[INFO] Copying 6 resources
+[INFO] 
+[INFO] --- resources:3.2.0:resources (default-resources) @ sample-application ---
+[WARNING]  Parameter 'resources' is read-only, must not be used in configuration
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Using 'UTF-8' encoding to copy filtered properties files.
+[INFO] Copying 4 resources
+[INFO] Copying 6 resources
+[INFO] 
+[INFO] --- enforcer:3.0.0-M3:enforce (enforce-versions) @ sample-application ---
+[INFO] 
+[INFO] --- enforcer:3.0.0-M3:enforce (enforce-dependencyConvergence) @ sample-application ---
+[WARNING] 
+Dependency convergence error for com.google.code.findbugs:jsr305:3.0.2 paths to dependency are:
++-com.aws.pattern.myapp:sample-application:0.0.1-SNAPSHOT
+  +-org.zalando:problem-spring-web:0.26.2
+    +-org.zalando:problem-violations:0.26.2
+      +-com.google.code.findbugs:jsr305:3.0.2
+and
++-com.aws.pattern.myapp:sample-application:0.0.1-SNAPSHOT
+  +-org.zalando:problem-spring-web:0.26.2
+    +-org.zalando:problem-spring-common:0.26.2
+      +-com.google.code.findbugs:jsr305:3.0.2
+and
++-com.aws.pattern.myapp:sample-application:0.0.1-SNAPSHOT
+  +-org.zalando:problem-spring-web:0.26.2
+    +-com.google.code.findbugs:jsr305:3.0.2
+and
++-com.aws.pattern.myapp:sample-application:0.0.1-SNAPSHOT
+  +-org.zalando:problem-spring-web:0.26.2
+    +-org.zalando:faux-pas:0.8.0
+      +-com.google.code.findbugs:jsr305:3.0.2
+and
++-com.aws.pattern.myapp:sample-application:0.0.1-SNAPSHOT
+  +-org.springframework.cloud:spring-cloud-starter-netflix-hystrix:2.2.8.RELEASE
+    +-org.springframework.cloud:spring-cloud-starter-netflix-archaius:2.2.8.RELEASE
+      +-com.netflix.archaius:archaius-core:0.7.7
+        +-com.google.code.findbugs:jsr305:3.0.1
+
+[WARNING] 
+Dependency convergence error for com.netflix.archaius:archaius-core:0.7.7 paths to dependency are:
++-com.aws.pattern.myapp:sample-application:0.0.1-SNAPSHOT
+  +-org.springframework.cloud:spring-cloud-starter-netflix-hystrix:2.2.8.RELEASE
+    +-org.springframework.cloud:spring-cloud-starter-netflix-archaius:2.2.8.RELEASE
+      +-com.netflix.archaius:archaius-core:0.7.7
+and
++-com.aws.pattern.myapp:sample-application:0.0.1-SNAPSHOT
+  +-org.springframework.cloud:spring-cloud-starter-netflix-hystrix:2.2.8.RELEASE
+    +-com.netflix.hystrix:hystrix-core:1.5.18
+      +-com.netflix.archaius:archaius-core:0.4.1
+
+[WARNING] 
+Dependency convergence error for org.mapstruct:mapstruct:1.4.2.Final paths to dependency are:
++-com.aws.pattern.myapp:sample-application:0.0.1-SNAPSHOT
+  +-io.springfox:springfox-oas:3.0.0
+    +-org.mapstruct:mapstruct:1.4.2.Final
+and
++-com.aws.pattern.myapp:sample-application:0.0.1-SNAPSHOT
+  +-io.springfox:springfox-swagger2:3.0.0
+    +-org.mapstruct:mapstruct:1.4.2.Final
+and
++-com.aws.pattern.myapp:sample-application:0.0.1-SNAPSHOT
+  +-org.mapstruct:mapstruct:1.6.3
+
+[WARNING] 
+Dependency convergence error for org.wildfly.common:wildfly-common:1.5.2.Final paths to dependency are:
++-com.aws.pattern.myapp:sample-application:0.0.1-SNAPSHOT
+  +-org.springframework.boot:spring-boot-starter-undertow:2.4.7
+    +-io.undertow:undertow-core:2.2.8.Final
+      +-org.jboss.xnio:xnio-api:3.8.0.Final
+        +-org.wildfly.common:wildfly-common:1.5.2.Final
+and
++-com.aws.pattern.myapp:sample-application:0.0.1-SNAPSHOT
+  +-org.springframework.boot:spring-boot-starter-undertow:2.4.7
+    +-io.undertow:undertow-core:2.2.8.Final
+      +-org.jboss.xnio:xnio-api:3.8.0.Final
+        +-org.wildfly.client:wildfly-client-config:1.0.1.Final
+          +-org.wildfly.common:wildfly-common:1.2.0.Final
+
+[WARNING] 
+Dependency convergence error for org.hdrhistogram:HdrHistogram:2.1.12 paths to dependency are:
++-com.aws.pattern.myapp:sample-application:0.0.1-SNAPSHOT
+  +-org.springframework.boot:spring-boot-starter-actuator:2.4.7
+    +-io.micrometer:micrometer-core:1.6.7
+      +-org.hdrhistogram:HdrHistogram:2.1.12
+and
++-com.aws.pattern.myapp:sample-application:0.0.1-SNAPSHOT
+  +-org.springframework.cloud:spring-cloud-starter-netflix-hystrix:2.2.8.RELEASE
+    +-com.netflix.hystrix:hystrix-core:1.5.18
+      +-org.hdrhistogram:HdrHistogram:2.1.9
+
+[WARNING] 
+Dependency convergence error for org.apiguardian:apiguardian-api:1.1.0 paths to dependency are:
++-com.aws.pattern.myapp:sample-application:0.0.1-SNAPSHOT
+  +-org.springframework.boot:spring-boot-starter-test:2.4.7
+    +-org.junit.jupiter:junit-jupiter:5.7.2
+      +-org.junit.jupiter:junit-jupiter-api:5.7.2
+        +-org.apiguardian:apiguardian-api:1.1.0
+and
++-com.aws.pattern.myapp:sample-application:0.0.1-SNAPSHOT
+  +-org.springframework.boot:spring-boot-starter-test:2.4.7
+    +-org.junit.jupiter:junit-jupiter:5.7.2
+      +-org.junit.jupiter:junit-jupiter-api:5.7.2
+        +-org.junit.platform:junit-platform-commons:1.7.2
+          +-org.apiguardian:apiguardian-api:1.1.0
+and
++-com.aws.pattern.myapp:sample-application:0.0.1-SNAPSHOT
+  +-org.springframework.boot:spring-boot-starter-test:2.4.7
+    +-org.junit.jupiter:junit-jupiter:5.7.2
+      +-org.junit.jupiter:junit-jupiter-params:5.7.2
+        +-org.apiguardian:apiguardian-api:1.1.0
+and
++-com.aws.pattern.myapp:sample-application:0.0.1-SNAPSHOT
+  +-org.springframework.boot:spring-boot-starter-test:2.4.7
+    +-org.junit.jupiter:junit-jupiter:5.7.2
+      +-org.junit.jupiter:junit-jupiter-engine:5.7.2
+        +-org.apiguardian:apiguardian-api:1.1.0
+and
++-com.aws.pattern.myapp:sample-application:0.0.1-SNAPSHOT
+  +-com.tngtech.archunit:archunit-junit5-engine:0.19.0
+    +-com.tngtech.archunit:archunit-junit5-engine-api:0.19.0
+      +-org.junit.platform:junit-platform-engine:1.7.2
+        +-org.apiguardian:apiguardian-api:1.1.0
+and
++-com.aws.pattern.myapp:sample-application:0.0.1-SNAPSHOT
+  +-org.zalando:problem-spring-web:0.26.2
+    +-org.zalando:problem-violations:0.26.2
+      +-org.apiguardian:apiguardian-api:1.1.0
+and
++-com.aws.pattern.myapp:sample-application:0.0.1-SNAPSHOT
+  +-org.zalando:problem-spring-web:0.26.2
+    +-org.zalando:problem-spring-common:0.26.2
+      +-org.apiguardian:apiguardian-api:1.1.0
+and
++-com.aws.pattern.myapp:sample-application:0.0.1-SNAPSHOT
+  +-org.zalando:problem-spring-web:0.26.2
+    +-org.apiguardian:apiguardian-api:1.1.0
+and
++-com.aws.pattern.myapp:sample-application:0.0.1-SNAPSHOT
+  +-org.zalando:problem-spring-web:0.26.2
+    +-org.zalando:faux-pas:0.8.0
+      +-org.apiguardian:apiguardian-api:1.0.0
+
+[WARNING] Rule 0: org.apache.maven.plugins.enforcer.DependencyConvergence failed with message:
+Failed while enforcing releasability. See above detailed error message.
+[INFO] 
+[INFO] --- jacoco:0.8.15:prepare-agent (pre-unit-tests) @ sample-application ---
+[INFO] argLine set to -javaagent:/root/.m2/repository/org/jacoco/org.jacoco.agent/0.8.15/org.jacoco.agent-0.8.15-runtime.jar=destfile=/data/code/target/jacoco.exec -Djava.security.egd=file:/dev/./urandom -Xmx256m
+[INFO] 
+[INFO] --- properties:1.0.0:read-project-properties (default) @ sample-application ---
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ sample-application ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 33 source files with javac [debug release 17] to target/classes
+[INFO] 
+[INFO] --- resources:3.2.0:testResources (default-testResources) @ sample-application ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Using 'UTF-8' encoding to copy filtered properties files.
+[INFO] Copying 2 resources
+[INFO] 
+[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ sample-application ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 11 source files with javac [debug release 17] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.0.0-M5:test (default-test) @ sample-application ---
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+2026-06-11 03:54:06.229 DEBUG   --- [           main] com.tngtech.archunit.ArchConfiguration   : No configuration found in classpath at archunit.properties => Using default configuration
+[INFO] Running com.aws.pattern.myapp.ArchTest
+2026-06-11 03:54:08.529  INFO   --- [           main] com.tngtech.archunit.core.PluginLoader   : Detected Java version 17.0.19
+2026-06-11 03:54:08.536 DEBUG   --- [           main] com.tngtech.archunit.core.PluginLoader   : Current Java version is compatible to JAVA_9 => Loading Plugin com.tngtech.archunit.core.importer.ModuleImportPlugin
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 12.299 s - in com.aws.pattern.myapp.ArchTest
+[INFO] Running com.aws.pattern.myapp.config.WebConfigurerTest
+2026-06-11 03:54:27.022  INFO   --- [           main] c.a.pattern.myapp.config.WebConfigurer   : Web application configuration, using profiles: dev
+2026-06-11 03:54:27.022  INFO   --- [           main] c.a.pattern.myapp.config.WebConfigurer   : Web application fully configured
+2026-06-11 03:54:28.424 DEBUG   --- [           main] org.jboss.logging                        : Logging Provider: org.jboss.logging.Log4j2LoggerProvider
+2026-06-11 03:54:30.113 DEBUG   --- [           main] _.s.web.servlet.HandlerMapping.Mappings  : 
+	c.a.p.m.c.WebConfigurerTestController:
+	{GET [/test/test-cors]}: testCorsOnOtherPath()
+	{GET [/api/test-cors]}: testCorsOnApiPath()
+2026-06-11 03:54:33.131 DEBUG   --- [           main] _.s.web.servlet.HandlerMapping.Mappings  : 
+	c.a.p.m.c.WebConfigurerTestController:
+	{GET [/test/test-cors]}: testCorsOnOtherPath()
+	{GET [/api/test-cors]}: testCorsOnApiPath()
+2026-06-11 03:54:33.316 DEBUG   --- [           main] _.s.web.servlet.HandlerMapping.Mappings  : 
+	c.a.p.m.c.WebConfigurerTestController:
+	{GET [/test/test-cors]}: testCorsOnOtherPath()
+	{GET [/api/test-cors]}: testCorsOnApiPath()
+2026-06-11 03:54:33.423  INFO   --- [           main] c.a.pattern.myapp.config.WebConfigurer   : Web application configuration, using profiles: prod
+2026-06-11 03:54:33.425  INFO   --- [           main] c.a.pattern.myapp.config.WebConfigurer   : Web application fully configured
+2026-06-11 03:54:33.522 DEBUG   --- [           main] _.s.web.servlet.HandlerMapping.Mappings  : 
+	c.a.p.m.c.WebConfigurerTestController:
+	{GET [/test/test-cors]}: testCorsOnOtherPath()
+	{GET [/api/test-cors]}: testCorsOnApiPath()
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 12.999 s - in com.aws.pattern.myapp.config.WebConfigurerTest
+[INFO] Running com.aws.pattern.myapp.security.SecurityUtilsUnitTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.313 s - in com.aws.pattern.myapp.security.SecurityUtilsUnitTest
+[INFO] Running com.aws.pattern.myapp.security.jwt.JWTFilterTest
+2026-06-11 03:54:34.515  INFO   --- [           main] c.a.p.myapp.security.jwt.TokenProvider   : Invalid JWT token.
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.406 s - in com.aws.pattern.myapp.security.jwt.JWTFilterTest
+[INFO] Running com.aws.pattern.myapp.security.jwt.TokenProviderTest
+2026-06-11 03:54:35.618  INFO   --- [           main] c.a.p.myapp.security.jwt.TokenProvider   : Invalid JWT token.
+2026-06-11 03:54:35.624  INFO   --- [           main] c.a.p.myapp.security.jwt.TokenProvider   : Invalid JWT token.
+2026-06-11 03:54:35.630  INFO   --- [           main] c.a.p.myapp.security.jwt.TokenProvider   : Invalid JWT token.
+2026-06-11 03:54:35.633  WARN   --- [           main] c.a.p.myapp.security.jwt.TokenProvider   : Warning: the JWT key used is not Base64-encoded. We recommend using the `jhipster.security.authentication.jwt.base64-secret` key for optimum security.
+2026-06-11 03:54:35.720  INFO   --- [           main] c.a.p.myapp.security.jwt.TokenProvider   : Invalid JWT token.
+2026-06-11 03:54:35.731  INFO   --- [           main] c.a.p.myapp.security.jwt.TokenProvider   : Invalid JWT token.
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.193 s - in com.aws.pattern.myapp.security.jwt.TokenProviderTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 24, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.15:report (post-unit-test) @ sample-application ---
+[INFO] Loading execution data file /data/code/target/jacoco.exec
+[INFO] Analyzed bundle 'Sample Application' with 23 classes
+[INFO] 
+[INFO] --- jar:3.5.0:jar (default-jar) @ sample-application ---
+[INFO] Building jar: /data/code/target/sample-application-0.0.1-SNAPSHOT.jar
+[INFO] 
+[INFO] --- spring-boot:2.4.7:repackage (default) @ sample-application ---
+[INFO] Replacing main artifact with repackaged archive
+[INFO] 
+[INFO] --- jacoco:0.8.15:prepare-agent-integration (pre-integration-tests) @ sample-application ---
+[INFO] argLine set to -javaagent:/root/.m2/repository/org/jacoco/org.jacoco.agent/0.8.15/org.jacoco.agent-0.8.15-runtime.jar=destfile=/data/code/target/jacoco-it.exec -Djava.security.egd=file:/dev/./urandom -Xmx256m
+[INFO] 
+[INFO] --- failsafe:3.0.0-M5:integration-test (integration-test) @ sample-application ---
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+2026-06-11 03:54:57.034 DEBUG   --- [           main] com.tngtech.archunit.ArchConfiguration   : No configuration found in classpath at archunit.properties => Using default configuration
+[INFO] Running com.aws.pattern.myapp.web.rest.errors.ExceptionTranslatorIT
+
+        ██╗ ██╗   ██╗ ████████╗ ███████╗   ██████╗ ████████╗ ████████╗ ███████╗
+        ██║ ██║   ██║ ╚══██╔══╝ ██╔═══██╗ ██╔════╝ ╚══██╔══╝ ██╔═════╝ ██╔═══██╗
+        ██║ ████████║    ██║    ███████╔╝ ╚█████╗     ██║    ██████╗   ███████╔╝
+  ██╗   ██║ ██╔═══██║    ██║    ██╔════╝   ╚═══██╗    ██║    ██╔═══╝   ██╔══██║
+  ╚██████╔╝ ██║   ██║ ████████╗ ██║       ██████╔╝    ██║    ████████╗ ██║  ╚██╗
+   ╚═════╝  ╚═╝   ╚═╝ ╚═══════╝ ╚═╝       ╚═════╝     ╚═╝    ╚═══════╝ ╚═╝   ╚═╝
+
+:: JHipster 🤓  :: Running Spring Boot 2.4.7 ::
+:: https://www.jhipster.tech ::
+
+2026-06-11 03:55:09.335  INFO 583 --- [           main] c.a.p.m.w.r.e.ExceptionTranslatorIT      : Starting ExceptionTranslatorIT using Java 17.0.19 on 34da698599f8 with PID 583 (started by root in /data/code)
+2026-06-11 03:55:09.337  INFO 583 --- [           main] c.a.p.m.w.r.e.ExceptionTranslatorIT      : No active profile set, falling back to default profiles: default
+2026-06-11 03:55:26.322 DEBUG 583 --- [           main] i.m.c.u.i.logging.InternalLoggerFactory  : Using SLF4J as the default logging framework
+2026-06-11 03:55:34.112 DEBUG 583 --- [           main] org.jboss.logging                        : Logging Provider: org.jboss.logging.Log4j2LoggerProvider
+2026-06-11 03:55:36.216 DEBUG 583 --- [           main] _.s.web.servlet.HandlerMapping.Mappings  : 
+	c.a.p.m.c.WebConfigurerTestController:
+	{GET [/test/test-cors]}: testCorsOnOtherPath()
+	{GET [/api/test-cors]}: testCorsOnApiPath()
+2026-06-11 03:55:36.223 DEBUG 583 --- [           main] _.s.web.servlet.HandlerMapping.Mappings  : 
+	c.a.p.m.w.r.e.ExceptionTranslatorTestController:
+	{GET [/api/exception-translator-test/missing-servlet-request-part]}: missingServletRequestPartException(String)
+	{GET [/api/exception-translator-test/response-status]}: exceptionWithResponseStatus()
+	{POST [/api/exception-translator-test/method-argument]}: methodArgument(TestDTO)
+	{GET [/api/exception-translator-test/missing-servlet-request-parameter]}: missingServletRequestParameterException(String)
+	{GET [/api/exception-translator-test/access-denied]}: accessdenied()
+	{GET [/api/exception-translator-test/unauthorized]}: unauthorized()
+	{GET [/api/exception-translator-test/internal-server-error]}: internalServerError()
+2026-06-11 03:55:36.229 DEBUG 583 --- [           main] _.s.web.servlet.HandlerMapping.Mappings  : 
+	c.a.p.m.w.r.HelloResource:
+	{GET [/]}: sayHello()
+2026-06-11 03:55:36.314 DEBUG 583 --- [           main] _.s.web.servlet.HandlerMapping.Mappings  : 
+	o.s.b.a.w.s.e.BasicErrorController:
+	{ [/error]}: error(HttpServletRequest)
+	{ [/error], produces [text/html]}: errorHtml(HttpServletRequest,HttpServletResponse)
+2026-06-11 03:55:36.614 DEBUG 583 --- [           main] _.s.web.servlet.HandlerMapping.Mappings  : 'beanNameHandlerMapping' {}
+2026-06-11 03:55:36.823 DEBUG 583 --- [           main] _.s.web.servlet.HandlerMapping.Mappings  : 'resourceHandlerMapping' {/webjars/**=ResourceHttpRequestHandler [Classpath [META-INF/resources/webjars/]], /**=ResourceHttpRequestHandler [Classpath [META-INF/resources/], Classpath [resources/], Classpath [static/], Classpath [public/], ServletContext [/]]}
+2026-06-11 03:55:41.437  INFO 583 --- [           main] c.a.p.m.w.r.e.ExceptionTranslatorIT      : Started ExceptionTranslatorIT in 36.22 seconds (JVM running for 58.717)
+2026-06-11 03:55:44.623  WARN 583 --- [           main] o.z.problem.spring.common.AdviceTraits   : Bad Request: Required request part 'part' is not present
+2026-06-11 03:55:45.435  WARN 583 --- [           main] o.z.problem.spring.common.AdviceTraits   : Bad Request: Required request parameter 'param' for method parameter type String is not present
+2026-06-11 03:55:45.615  WARN 583 --- [           main] o.z.problem.spring.common.AdviceTraits   : Forbidden: test access denied!
+2026-06-11 03:55:45.727 ERROR 583 --- [           main] o.z.problem.spring.common.AdviceTraits   : Internal Server Error
+
+java.lang.RuntimeException: null
+	at com.aws.pattern.myapp.web.rest.errors.ExceptionTranslatorTestController.internalServerError(ExceptionTranslatorTestController.java:40)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:197)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:141)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:106)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:894)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:808)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1063)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1006)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:898)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:497)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:883)
+	at org.springframework.test.web.servlet.TestDispatcherServlet.service(TestDispatcherServlet.java:72)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:584)
+	at org.springframework.mock.web.MockFilterChain$ServletFilterProxy.doFilter(MockFilterChain.java:167)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:134)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:134)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:327)
+	at org.springframework.security.web.access.intercept.FilterSecurityInterceptor.invoke(FilterSecurityInterceptor.java:115)
+	at org.springframework.security.web.access.intercept.FilterSecurityInterceptor.doFilter(FilterSecurityInterceptor.java:81)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:119)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:113)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:126)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:81)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:105)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:149)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336)
+	at com.aws.pattern.myapp.security.jwt.JWTFilter.doFilter(JWTFilter.java:37)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:103)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:89)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336)
+	at org.springframework.security.web.context.SecurityContextPersistenceFilter.doFilter(SecurityContextPersistenceFilter.java:110)
+	at org.springframework.security.web.context.SecurityContextPersistenceFilter.doFilter(SecurityContextPersistenceFilter.java:80)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:55)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:211)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:183)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:358)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:271)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:134)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:134)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:134)
+	at org.springframework.boot.actuate.metrics.web.servlet.WebMvcMetricsFilter.doFilterInternal(WebMvcMetricsFilter.java:97)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:134)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:134)
+	at org.springframework.test.web.servlet.MockMvc.perform(MockMvc.java:183)
+	at com.aws.pattern.myapp.web.rest.errors.ExceptionTranslatorIT.testInternalServerError(ExceptionTranslatorIT.java:103)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:688)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:149)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:140)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:84)
+	at org.junit.jupiter.engine.execution.ExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(ExecutableInvoker.java:115)
+	at org.junit.jupiter.engine.execution.ExecutableInvoker.lambda$invoke$0(ExecutableInvoker.java:105)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.ExecutableInvoker.invoke(ExecutableInvoker.java:104)
+	at org.junit.jupiter.engine.execution.ExecutableInvoker.invoke(ExecutableInvoker.java:98)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$6(TestMethodTestDescriptor.java:210)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:206)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:131)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:65)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$5(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$7(NodeTestTask.java:129)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:127)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:126)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:84)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:38)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$5(NodeTestTask.java:143)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$7(NodeTestTask.java:129)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:127)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:126)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:84)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:38)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$5(NodeTestTask.java:143)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$7(NodeTestTask.java:129)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:127)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:126)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:84)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:32)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:51)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:108)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:88)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:67)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:52)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:96)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:75)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:188)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:154)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:128)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:428)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:562)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:548)
+
+2026-06-11 03:55:45.916  WARN 583 --- [           main] o.z.problem.spring.common.AdviceTraits   : Method Not Allowed: Request method 'POST' not supported
+2026-06-11 03:55:46.020  WARN 583 --- [           main] o.z.problem.spring.common.AdviceTraits   : Bad Request: null
+2026-06-11 03:55:46.815  WARN 583 --- [           main] o.z.problem.spring.common.AdviceTraits   : Bad Request: Validation failed for argument [0] in public void com.aws.pattern.myapp.web.rest.errors.ExceptionTranslatorTestController.methodArgument(com.aws.pattern.myapp.web.rest.errors.ExceptionTranslatorTestController$TestDTO): [Field error in object 'testDTO' on field 'test': rejected value [null]; codes [NotNull.testDTO.test,NotNull.test,NotNull.java.lang.String,NotNull]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [testDTO.test,test]; arguments []; default message [test]]; default message [must not be null]] 
+2026-06-11 03:55:46.929  WARN 583 --- [           main] o.z.problem.spring.common.AdviceTraits   : Unauthorized: test authentication failed!
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 47.001 s - in com.aws.pattern.myapp.web.rest.errors.ExceptionTranslatorIT
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.15:report-integration (post-integration-tests) @ sample-application ---
+[INFO] Loading execution data file /data/code/target/jacoco-it.exec
+[INFO] Analyzed bundle 'Sample Application' with 23 classes
+[INFO] 
+[INFO] --- checkstyle:3.6.0:check (default) @ sample-application ---
+[INFO] You have 0 Checkstyle violations.
+[INFO] 
+[INFO] --- failsafe:3.0.0-M5:verify (verify) @ sample-application ---
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  02:27 min
+[INFO] Finished at: 2026-06-11T03:55:51Z
+[INFO] ------------------------------------------------------------------------
