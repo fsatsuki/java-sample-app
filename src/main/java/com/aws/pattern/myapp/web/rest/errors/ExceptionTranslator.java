@@ -73,9 +73,9 @@ public class ExceptionTranslator implements ProblemHandling, SecurityAdviceTrait
             .withTitle(problem.getTitle())
             .with(PATH_KEY, requestUri);
 
-        if (problem instanceof ConstraintViolationProblem) {
+        if (problem instanceof ConstraintViolationProblem violationProblem) {
             builder
-                .with(VIOLATIONS_KEY, ((ConstraintViolationProblem) problem).getViolations())
+                .with(VIOLATIONS_KEY, violationProblem.getViolations())
                 .with(MESSAGE_KEY, ErrorConstants.ERR_VALIDATION);
         } else {
             builder.withCause(((DefaultProblem) problem).getCause()).withDetail(problem.getDetail()).withInstance(problem.getInstance());
