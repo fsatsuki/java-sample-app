@@ -136,7 +136,7 @@ public class ExceptionTranslator implements ProblemHandling, SecurityAdviceTrait
                     .withStatus(status)
                     .withDetail("Unable to convert http message")
                     .withCause(
-                        Optional.ofNullable(throwable.getCause()).filter(cause -> isCausalChainsEnabled()).map(this::toProblem).orElse(null)
+                        Optional.ofNullable(throwable.getCause()).filter(_ -> isCausalChainsEnabled()).map(this::toProblem).orElse(null)
                     );
             }
             if (containsPackageName(throwable.getMessage())) {
@@ -147,7 +147,7 @@ public class ExceptionTranslator implements ProblemHandling, SecurityAdviceTrait
                     .withStatus(status)
                     .withDetail("Unexpected runtime exception")
                     .withCause(
-                        Optional.ofNullable(throwable.getCause()).filter(cause -> isCausalChainsEnabled()).map(this::toProblem).orElse(null)
+                        Optional.ofNullable(throwable.getCause()).filter(_ -> isCausalChainsEnabled()).map(this::toProblem).orElse(null)
                     );
             }
         }
@@ -159,7 +159,7 @@ public class ExceptionTranslator implements ProblemHandling, SecurityAdviceTrait
             .withStatus(status)
             .withDetail(throwable.getMessage())
             .withCause(
-                Optional.ofNullable(throwable.getCause()).filter(cause -> isCausalChainsEnabled()).map(this::toProblem).orElse(null)
+                Optional.ofNullable(throwable.getCause()).filter(_ -> isCausalChainsEnabled()).map(this::toProblem).orElse(null)
             );
     }
 
