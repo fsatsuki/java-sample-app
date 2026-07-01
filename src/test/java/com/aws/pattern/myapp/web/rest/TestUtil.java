@@ -77,7 +77,7 @@ public final class TestUtil {
                     return false;
                 }
                 return true;
-            } catch (DateTimeParseException e) {
+            } catch (DateTimeParseException _) {
                 mismatchDescription.appendText("was ").appendValue(item).appendText(", which could not be parsed as a ZonedDateTime");
                 return false;
             }
